@@ -1,0 +1,52 @@
+{
+  "packageId": "io.github.dttorres_creator.twa",
+  "host": "dttorres-creator.github.io",
+  "name": "Primeiros Passos",
+  "launcherName": "Primeiros Passos",
+  "display": "standalone",
+  "orientation": "portrait",
+  "themeColor": "#13122B",
+  "themeColorDark": "#13122B",
+  "navigationColor": "#13122B",
+  "navigationColorDark": "#13122B",
+  "navigationDividerColor": "#13122B",
+  "navigationDividerColorDark": "#13122B",
+  "backgroundColor": "#13122B",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://dttorres-creator.github.io/icon-512.png",
+  "maskableIconUrl": "https://dttorres-creator.github.io/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "upload"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://dttorres-creator.github.io/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://dttorres-creator.github.io/",
+  "minSdkVersion": 24,
+  "fingerprints": [
+    {
+      "name": "chave de upload",
+      "value": "A8:36:74:AD:39:CE:75:D0:07:91:B3:58:6E:0A:25:9C:41:C1:5A:52:CF:D1:0B:43:80:52:0E:22:99:00:F2:E3"
+    }
+  ],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "displayOverride": [],
+  "appVersion": "1.0.0"
+}
