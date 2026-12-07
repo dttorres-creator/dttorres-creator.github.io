@@ -1,10 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
-      "package_name": "TROCAR_PELO_PACKAGE_ID",
-      "sha256_cert_fingerprints": ["TROCAR_PELA_IMPRESSAO_DIGITAL_SHA256"]
+      "package_name": "io.github.dttorres_creator.twa",
+      "sha256_cert_fingerprints": [
+        "A8:36:74:AD:39:CE:75:D0:07:91:B3:58:6E:0A:25:9C:41:C1:5A:52:CF:D1:0B:43:80:52:0E:22:99:00:F2:E3"
+      ]
     }
   }
 ]
